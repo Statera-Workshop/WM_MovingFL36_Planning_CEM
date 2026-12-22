@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) Phase 2 series of the Statera Worki
 
 | item | function (Taxonomy v0.8) | learning paradigm | evidence_level | S verdict (seed 777) | value |
 |---|---|---|---|---|---|
-| World_Model_Based_Planning | M07 planning.path_motion_planning | none (planning with a learned model) | inference only | pass | 0.305 mean over 4 seeds (range 0.200 - 0.400) |
+| World_Model_Based_Planning | M07 planning.path_motion_planning | none (planning with a learned model) | inference only | pass | 0.297 mean over 6 seeds (range 0.200 - 0.400) |
 
 ## Method
 
@@ -26,6 +26,8 @@ Paper: CEM planning in learned models as in PlaNet (Hafner et al. 2019, arXiv:18
 | wm_plan_s780 | 780 | pass | goal_success | 0.300 | - -> - | 0.01 | success_random=0.000, success_identity_model=0.000, peak_vram_gb=0.060 |
 | wm_plan_s781 | 781 | fail(below_min) | goal_success | 0.120 | - -> - | 0.01 | success_random=0.000, success_identity_model=0.000, peak_vram_gb=0.060 |
 | wm_plan_s782 | 782 | fail(below_min) | goal_success | 0.160 | - -> - | 0.01 | success_random=0.000, success_identity_model=0.000, peak_vram_gb=0.060 |
+| wm_plan_s783 | 783 | pass | goal_success | 0.260 | - -> - | 0.01 | success_random=0.000, success_identity_model=0.000, peak_vram_gb=0.060 |
+| wm_plan_s784 | 784 | pass | goal_success | 0.300 | - -> - | 0.01 | success_random=0.000, success_identity_model=0.000, peak_vram_gb=0.060 |
 
 S verdict rule (S-infer / S-run): loads, runs on every sample with finite output, and the value is at least the job's minimum (stored in `results/<run>/result.json`); nothing is trained.
 
