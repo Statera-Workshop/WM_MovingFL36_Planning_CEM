@@ -29,6 +29,17 @@ Paper: CEM planning in learned models as in PlaNet (Hafner et al. 2019, arXiv:18
 | wm_plan_s783 | 783 | pass | goal_success | 0.260 | - -> - | 0.01 | success_random=0.000, success_identity_model=0.000, peak_vram_gb=0.060 |
 | wm_plan_s784 | 784 | pass | goal_success | 0.300 | - -> - | 0.01 | success_random=0.000, success_identity_model=0.000, peak_vram_gb=0.060 |
 
+## Known failures - challengers welcome
+
+These runs of this repository did not pass the S rule. They are kept as they are: no tuning was done after the failure. The mean in the Status table uses the passing runs only, so read it together with this table. The verdict, the reason and the full logs (`results/<run>/result.json`, `loss.jsonl`) are published so that the failure can be checked.
+
+| run | seed | S verdict | reason / value |
+|---|---|---|---|
+| wm_plan_s781 | 781 | fail(below_min) | 0.12 < 0.2 |
+| wm_plan_s782 | 782 | fail(below_min) | 0.16 < 0.2 |
+
+**Looking for challengers.** If you can make this method converge or pass on the same data and budget - a fix, a better setting, a bug report in `code/` - please open an Issue or a Pull Request with your change and the resulting `results/<run>/` files. The S rule above is the bar; a run that meets it will be added to this table with credit.
+
 S verdict rule (S-infer / S-run): loads, runs on every sample with finite output, and the value is at least the job's minimum (stored in `results/<run>/result.json`); nothing is trained.
 
 ## Weights (Release v1.0)
