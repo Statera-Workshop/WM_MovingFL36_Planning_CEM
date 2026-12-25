@@ -1,0 +1,29 @@
+{
+  "model": "wm_plan_s786",
+  "group": "WM",
+  "stage": "S-run",
+  "metric": "goal_success",
+  "value": 0.18,
+  "baseline": null,
+  "criteria": {
+    "metric_min": 0.2
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-26 01:48:26",
+  "extra": {
+    "item": "World_Model_Based_Planning",
+    "world_model": "~/Phase2/results/wm_acwm_10k_s786/model.pth",
+    "success_identity_model": 0.0,
+    "success_random": 0.0,
+    "episodes": 50,
+    "planner": "CEM MPC horizon 6, pop 64, 4 iters, 8 elites",
+    "peak_vram_gb": 0.06,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": null,
+  "last10_loss": null,
+  "steps": 0,
+  "gpu_h": 0.011,
+  "end": "2026-12-26 01:49:07"
+}
